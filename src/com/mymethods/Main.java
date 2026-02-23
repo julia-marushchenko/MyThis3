@@ -13,11 +13,11 @@ public class Main {
 
         // Creating instance of a class with default constructor.
         Client cl = new Client();
-        cl.print(); // Output:
+        cl.print(); // Output: Client without name
 
         // Creating instance of a class with default constructor.
         Client cl1 = new Client("Tschibo");
-        cl1.print(); // Output:
+        cl1.print(); // Output: Tschibo
 
     }
 }
